@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1> Missão 4: Botão que troca o texto</h1>
+    <h1>clique no botão para exibir mensagem!</h1>
+    <button id="btnSaudar">clique aqui</button>
+    <a href="index.html">HOME</a>
+<p id="mensagem"></p>
+<script>
+const botao = document.querySelector('#btnSaudar');
+const msg = document.querySelector('#mensagem');
+
+botao.addEventListener('click', () => {
+msg.textContent = 'ola! Você clicou no botão!';
+});
+</script>
+</body>
+</html>

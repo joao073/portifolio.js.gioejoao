@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Estilizado</title>
+    <style>
+        /* Resetando margem e padding */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .menu {
+            background-color: #333;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .menu a {
+            text-decoration: none;
+            color: white;
+            background-color: #555;
+            padding: 15px 30px;
+            margin: 5px;
+            width: 100%;
+            text-align: center;
+            font-size: 18px;
+            border-radius: 4px;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        .menu a:hover {
+            background-color: #007BFF;
+            transform: scale(1.05);
+        }
+
+        .menu a:active {
+            background-color: #0056b3;
+        }
+
+        /* Estilo para um título no topo do menu */
+        .menu-title {
+            background-color: #222;
+            color: #fff;
+            font-size: 24px;
+            padding: 15px;
+            width: 100%;
+            text-align: center;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu">
+        <div class="menu-title">Acesso às Missões</div>
+        <a href="missao2.html">Missão 2</a>
+        <a href="missao3.html">Missão 3</a>
+        <a href="missao4.html">Missão 4</a>
+        <a href="missao5.html">Missão 5</a>
+        <a href="missao6.html">Missão 6</a>
+        <a href="missao7_1.html">Missão 7 - Parte 1</a>
+        <a href="missao7_2.html">Missão 7 - Parte 2</a>
+    </div>
+</body>
+</html>
